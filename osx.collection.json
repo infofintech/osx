@@ -1,182 +1,182 @@
 {
     "2005": {
-        "title": "Mac OS X 10.4 Tiger",
+        "title": "Mac OS X 10.4 Tiger (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.4 Τίγρης",
-            "GR": "Mac OS X 10.4 Τίγρης",
-            "RU": "Mac OS X 10.4 Тигр",
-            "UA": "Mac OS X 10.4 Тигр"
+            "CY": "Mac OS X 10.4 Τίγρης (WWDC [id])",
+            "GR": "Mac OS X 10.4 Τίγρης (WWDC [id])",
+            "RU": "Mac OS X 10.4 Тигр (WWDC [id])",
+            "UA": "Mac OS X 10.4 Тигр (WWDC [id])"
         }
     },
     "2006": {
-        "title": "Mac OS X 10.4 Tiger (updates 10.4.4–10.4.9)",
+        "title": "Mac OS X 10.4.4-10.4.9 Tiger (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.4 Τίγρης",
-            "GR": "Mac OS X 10.4 Τίγρης",
-            "RU": "Mac OS X 10.4 Тигр",
-            "UA": "Mac OS X 10.4 Тигр"
+            "CY": "Mac OS X 10.4 Τίγρης (WWDC [id])",
+            "GR": "Mac OS X 10.4 Τίγρης (WWDC [id])",
+            "RU": "Mac OS X 10.4 Тигр (WWDC [id])",
+            "UA": "Mac OS X 10.4 Тигр (WWDC [id])"
         }
     },
     "2007": {
-        "title": "Mac OS X 10.5 Leopard",
+        "title": "Mac OS X 10.5 Leopard (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.5 Λεοπάρδη",
-            "GR": "Mac OS X 10.5 Λεοπάρδη",
-            "RU": "Mac OS X 10.5 Леопард",
-            "UA": "Mac OS X 10.5 Леопард"
+            "CY": "Mac OS X 10.5 Λεοπάρδη (WWDC [id])",
+            "GR": "Mac OS X 10.5 Λεοπάρδη (WWDC [id])",
+            "RU": "Mac OS X 10.5 Леопард (WWDC [id])",
+            "UA": "Mac OS X 10.5 Леопард (WWDC [id])"
         }
     },
     "2008": {
-        "title": "Mac OS X 10.5 Leopard (updates 10.5.2–10.5.6)",
+        "title": "Mac OS X 10.5.2-10.5.6 Leopard (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.5 Λεοπάρδη",
-            "GR": "Mac OS X 10.5 Λεοπάρδη",
-            "RU": "Mac OS X 10.5 Леопард",
-            "UA": "Mac OS X 10.5 Леопард"
+            "CY": "Mac OS X 10.5 Λεοπάρδη (WWDC [id])",
+            "GR": "Mac OS X 10.5 Λεοπάρδη (WWDC [id])",
+            "RU": "Mac OS X 10.5 Леопард (WWDC [id])",
+            "UA": "Mac OS X 10.5 Леопард (WWDC [id])"
         }
     },
     "2009": {
-        "title": "Mac OS X 10.6 Snow Leopard",
+        "title": "Mac OS X 10.6 Snow Leopard (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη",
-            "GR": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη",
-            "RU": "Mac OS X 10.6 Снежный барс",
-            "UA": "Mac OS X 10.6 Сніжний барс"
+            "CY": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη (WWDC [id])",
+            "GR": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη (WWDC [id])",
+            "RU": "Mac OS X 10.6 Снежный барс (WWDC [id])",
+            "UA": "Mac OS X 10.6 Сніжний барс (WWDC [id])"
         }
     },
     "2010": {
-        "title": "Mac OS X 10.6 Snow Leopard (updates 10.6.3–10.6.5)",
+        "title": "Mac OS X 10.6.3-10.6.5 Snow Leopard (WWDC [id])",
         "language": {
-            "CY": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη",
-            "GR": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη",
-            "RU": "Mac OS X 10.6 Снежный барс",
-            "UA": "Mac OS X 10.6 Сніжний барс"
+            "CY": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη (WWDC [id])",
+            "GR": "Mac OS X 10.6 Χιονισμένη Λεοπάρδη (WWDC [id])",
+            "RU": "Mac OS X 10.6 Снежный барс (WWDC [id])",
+            "UA": "Mac OS X 10.6 Сніжний барс (WWDC [id])"
         }
     },
     "2011": {
-        "title": "Mac OS X 10.7 Lion",
+        "title": "Mac OS X 10.7 Lion (WWDC [id])",
         "language": {
-            "CY": "OS X 10.8 Ορεινός Λέοντας",
-            "GR": "OS X 10.8 Ορεινός Λέοντας",
-            "RU": "OS X 10.8 Горный лев",
-            "UA": "OS X 10.8 Гірський лев"
+            "CY": "Mac OS X 10.7 Λέοντας (WWDC [id])",
+            "GR": "Mac OS X 10.7 Λέοντας (WWDC [id])",
+            "RU": "Mac OS X 10.7 Лев (WWDC [id])",
+            "UA": "Mac OS X 10.7 Лев (WWDC [id])"
         }
     },
     "2012": {
-        "title": "OS X 10.8 Mountain Lion",
+        "title": "OS X 10.8 Mountain Lion (WWDC [id])",
         "language": {
-            "CY": "OS X 10.8 Ορεινός Λέοντας",
-            "GR": "OS X 10.8 Ορεινός Λέοντας",
-            "RU": "OS X 10.8 Горный лев",
-            "UA": "OS X 10.8 Гірський лев"
+            "CY": "OS X 10.8 Ορεινός Λέοντας (WWDC [id])",
+            "GR": "OS X 10.8 Ορεινός Λέοντας (WWDC [id])",
+            "RU": "OS X 10.8 Горный лев (WWDC [id])",
+            "UA": "OS X 10.8 Гірський лев (WWDC [id])"
         }
     },
     "2013": {
-        "title": "OS X 10.9 Mavericks",
+        "title": "OS X 10.9 Mavericks (WWDC [id])",
         "language": {
-            "CY": "OS X 10.9 Μάβερικς",
-            "GR": "OS X 10.9 Μάβερικς",
-            "RU": "OS X 10.9 Маверикс",
-            "UA": "OS X 10.9 Маверікс"
+            "CY": "OS X 10.9 Μάβερικς (WWDC [id])",
+            "GR": "OS X 10.9 Μάβερικς (WWDC [id])",
+            "RU": "OS X 10.9 Маверикс (WWDC [id])",
+            "UA": "OS X 10.9 Маверікс (WWDC [id])"
         }
     },
     "2014": {
-        "title": "OS X 10.10 Yosemite",
+        "title": "OS X 10.10 Yosemite (WWDC [id])",
         "language": {
-            "CY": "OS X 10.10 Γιοσέμιτε",
-            "GR": "OS X 10.10 Γιοσέμιτε",
-            "RU": "OS X 10.10 Йосемити",
-            "UA": "OS X 10.10 Йосеміті"
+            "CY": "OS X 10.10 Γιοσέμιτε (WWDC [id])",
+            "GR": "OS X 10.10 Γιοσέμιτε (WWDC [id])",
+            "RU": "OS X 10.10 Йосемити (WWDC [id])",
+            "UA": "OS X 10.10 Йосеміті (WWDC [id])"
         }
     },
     "2015": {
-        "title": "OS X 10.11 El Capitan",
+        "title": "OS X 10.11 El Capitan (WWDC [id])",
         "language": {
-            "CY": "OS X 10.11 Ελ Καπιτάν",
-            "GR": "OS X 10.11 Ελ Καπιτάν",
-            "RU": "OS X 10.11 Эль-Капитан",
-            "UA": "OS X 10.11 Ель-Капітан"
+            "CY": "OS X 10.11 Ελ Καπιτάν (WWDC [id])",
+            "GR": "OS X 10.11 Ελ Καπιτάν (WWDC [id])",
+            "RU": "OS X 10.11 Эль-Капитан (WWDC [id])",
+            "UA": "OS X 10.11 Ель-Капітан (WWDC [id])"
         }
     },
     "2016": {
-        "title": "macOS 10.12 Sierra",
+        "title": "macOS 10.12 Sierra (WWDC [id])",
         "language": {
-            "CY": "macOS 10.12 Σιέρρα",
-            "GR": "macOS 10.12 Σιέρρα",
-            "RU": "macOS 10.12 Сьерра",
-            "UA": "macOS 10.12 Сьєрра"
+            "CY": "macOS 10.12 Σιέρρα (WWDC [id])",
+            "GR": "macOS 10.12 Σιέρρα (WWDC [id])",
+            "RU": "macOS 10.12 Сьерра (WWDC [id])",
+            "UA": "macOS 10.12 Сьєрра (WWDC [id])"
         }
     },
     "2017": {
-        "title": "macOS 10.13 High Sierra",
+        "title": "macOS 10.13 High Sierra (WWDC [id])",
         "language": {
-            "CY": "macOS 10.13 Χάι Σιέρρα",
-            "GR": "macOS 10.13 Χάι Σιέρρα",
-            "RU": "macOS 10.13 Хай-Сьерра",
-            "UA": "macOS 10.13 Хай-Сьєрра"
+            "CY": "macOS 10.13 Χάι Σιέρρα (WWDC [id])",
+            "GR": "macOS 10.13 Χάι Σιέρρα (WWDC [id])",
+            "RU": "macOS 10.13 Хай-Сьерра (WWDC [id])",
+            "UA": "macOS 10.13 Хай-Сьєрра (WWDC [id])"
         }
     },
     "2018": {
-        "title": "macOS 10.14 Mojave",
+        "title": "macOS 10.14 Mojave (WWDC [id])",
         "language": {
-            "CY": "macOS 10.14 Μοχάβε",
-            "GR": "macOS 10.14 Μοχάβε",
-            "RU": "macOS 10.14 Мохаве",
-            "UA": "macOS 10.14 Мохаве"
+            "CY": "macOS 10.14 Μοχάβε (WWDC [id])",
+            "GR": "macOS 10.14 Μοχάβε (WWDC [id])",
+            "RU": "macOS 10.14 Мохаве (WWDC [id])",
+            "UA": "macOS 10.14 Мохаве (WWDC [id])"
         }
     },
     "2019": {
-        "title": "macOS 10.15 Catalina",
+        "title": "macOS 10.15 Catalina (WWDC [id])",
         "language": {
-            "CY": "macOS 10.15 Καταλίνα",
-            "GR": "macOS 10.15 Καταλίνα",
-            "RU": "macOS 10.15 Каталина",
-            "UA": "macOS 10.15 Каталіна"
+            "CY": "macOS 10.15 Καταλίνα (WWDC [id])",
+            "GR": "macOS 10.15 Καταλίνα (WWDC [id])",
+            "RU": "macOS 10.15 Каталина (WWDC [id])",
+            "UA": "macOS 10.15 Каталіна (WWDC [id])"
         }
     },
     "2020": {
-        "title": "macOS 11 Big Sur",
+        "title": "macOS 11 Big Sur (WWDC [id])",
         "language": {
-            "CY": "macOS 11 Μπίγκ Σουρ",
-            "GR": "macOS 11 Μπίγκ Σουρ",
-            "RU": "macOS 11 Биг-Сур",
-            "UA": "macOS 11 Біг-Сур"
+            "CY": "macOS 11 Μπίγκ Σουρ (WWDC [id])",
+            "GR": "macOS 11 Μπίγκ Σουρ (WWDC [id])",
+            "RU": "macOS 11 Биг-Сур (WWDC [id])",
+            "UA": "macOS 11 Біг-Сур (WWDC [id])"
         }
     },
     "2021": {
-        "title": "macOS 12 Monterey",
+        "title": "macOS 12 Monterey (WWDC [id])",
         "language": {
-            "CY": "macOS 12 Μοντερέι",
-            "GR": "macOS 12 Μοντερέι",
-            "RU": "macOS 12 Монтерей",
-            "UA": "macOS 12 Монтерей"
+            "CY": "macOS 12 Μοντερέι (WWDC [id])",
+            "GR": "macOS 12 Μοντερέι (WWDC [id])",
+            "RU": "macOS 12 Монтерей (WWDC [id])",
+            "UA": "macOS 12 Монтерей (WWDC [id])"
         }
     },
     "2022": {
-        "title": "macOS 13 Ventura",
+        "title": "macOS 13 Ventura (WWDC [id])",
         "language": {
-            "CY": "macOS 13 Βεντούρα",
-            "GR": "macOS 13 Βεντούρα",
-            "RU": "macOS 13 Вентура",
-            "UA": "macOS 13 Вентура"
+            "CY": "macOS 13 Βεντούρα (WWDC [id])",
+            "GR": "macOS 13 Βεντούρα (WWDC [id])",
+            "RU": "macOS 13 Вентура (WWDC [id])",
+            "UA": "macOS 13 Вентура (WWDC [id])"
         }
     },
     "2023": {
-        "title": "macOS 14 Sonoma",
+        "title": "macOS 14 Sonoma (WWDC [id])",
         "language": {
-            "CY": "macOS 14 Σόνομα",
-            "GR": "macOS 14 Σόνομα",
-            "RU": "macOS 14 Сонома",
-            "UA": "macOS 14 Сонома"
+            "CY": "macOS 14 Σόνομα (WWDC [id])",
+            "GR": "macOS 14 Σόνομα (WWDC [id])",
+            "RU": "macOS 14 Сонома (WWDC [id])",
+            "UA": "macOS 14 Сонома (WWDC [id])"
         }
     },
     "2024": {
-        "title": "macOS 15 Sequoia",
+        "title": "macOS 15 Sequoia (WWDC [id])",
         "language": {
-            "CY": "macOS 15 Σεκόια",
-            "GR": "macOS 15 Σεκόια",
-            "RU": "macOS 15 Секвойя",
-            "UA": "macOS 15 Секвойя"
+            "CY": "macOS 15 Σεκόια (WWDC [id])",
+            "GR": "macOS 15 Σεκόια (WWDC [id])",
+            "RU": "macOS 15 Секвойя (WWDC [id])",
+            "UA": "macOS 15 Секвойя (WWDC [id])"
         }
     }
 }
